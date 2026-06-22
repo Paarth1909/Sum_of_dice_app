@@ -96,4 +96,5 @@ This project is open source and available under the MIT License.
 
 ---
 
+⭐ If you found this project interesting, consider giving it a star on GitHub
 
